@@ -1,2 +1,2 @@
 # decispec
-R package for Charts and Table Construction
+Decision-grade charting & table specifications for institutional research.
